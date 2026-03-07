@@ -1,11 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rock-Paper-Scissors</title>
+    <link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
+    <header>
+        <h1>Rock Paper Scissors</h1>
+    </header>
+
+    <main>
+        <section class="instruction">
+            <div class="info result">Let's Play !!</div>
+            <div class="rule message">First to win 5 points win the game</div>
+        </section>
+
+        <section class="buttons">
+            <div>
+                <button class="sign" id="rock">✊</button>
+                <label for="rock">Rock</label>
+            </div>
+
+            <div>
+                <button class="sign" id="paper">✋</button>
+                <label for="paper">Paper</label>
+            </div>
+
+            <div>
+                <button class="sign" id="scissors">✌️</button>
+                <label for="scissors">Scissors</label>
+            </div>
+        </section>
+
+        <section class="scoreboard">
+            <div id="player">
+                <div class="move">➖</div>
+                <div class="score">Player: 0</div>
+            </div>
+
+            <div id="computer">
+                <div class="move">➖</div>
+                <div class="score">Computer: 0</div>
+            </div>
+        </section>
+    </main>
+
+    <footer>Copyright © 2026 | All rights Reserved</footer>
+
     <script src="javascript.js"></script>
 </body>
+
 </html>
